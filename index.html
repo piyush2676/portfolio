@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Piyush Pandey</title>
+    <meta name="description" content="Piyush Pandey: backend engineer and M.Tech student at NIET. One continuous zoom from a transistor out to the planet, with my work at the stops." />
+    <meta property="og:title" content="Piyush Pandey" />
+    <meta property="og:description" content="Backend engineer. From one transistor out to the planet." />
+    <meta name="theme-color" content="#05070b" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- The 3D world and its floating labels sit behind everything else. -->
+    <canvas id="world" aria-hidden="true"></canvas>
+    <div id="labels" aria-hidden="true"></div>
+    <div id="scrim" aria-hidden="true"></div>
+
+    <header class="bar">
+      <a class="mark" href="/"></a>
+      <nav class="bar-links"></nav>
+    </header>
+
+    <!-- main.js fills this with one panel per stop. -->
+    <main id="panels"></main>
+
+    <div id="prompt" aria-hidden="true">
+      <span class="keys"><kbd class="up">&uarr;</kbd><kbd class="down">&darr;</kbd></span>
+      <p class="desk">
+        <b>Press &darr; to zoom out</b>
+        <span class="full">&uarr; goes back in. Scrolling works too, but the arrow keys are smoother.</span>
+        <span class="tip">Tip: the arrow keys are smoother than scrolling.</span>
+      </p>
+      <p class="touch"><b>Swipe up to zoom out</b></p>
+    </div>
+    <p id="edge" role="status" aria-live="polite"></p>
+
+    <div id="hud" aria-hidden="true">
+      <div><span>transistors in view, roughly</span><b id="hud-count">1</b></div>
+      <div><span>width of view</span><b id="hud-size">60 nm</b></div>
+    </div>
+
+    <div id="controls">
+      <span id="count">01 / 12</span>
+      <button class="ctl" data-dir="-1" aria-label="Previous stop">&uarr;</button>
+      <button class="ctl" data-dir="1" aria-label="Next stop">&darr;</button>
+    </div>
+
+    <noscript><p style="padding:100px 24px;max-width:640px;margin:auto">This site needs JavaScript. You can reach me at ppandey768500@gmail.com.</p></noscript>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
